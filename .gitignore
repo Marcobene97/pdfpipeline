@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+out/
+tests/_out/
+tests/_tmp.csv
+.venv/
+dist/
